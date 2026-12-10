@@ -77,6 +77,7 @@ export async function handleMessageV2(
           "TenantCertifiedDiscreteAttributeUpdated",
           "TenantRemoteIdAssigned",
           "MaintenanceTenantRemoteIdDeleted",
+          "TenantParentUpdated",
         ),
       },
       async (evt) => {

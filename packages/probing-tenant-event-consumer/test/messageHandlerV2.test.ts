@@ -217,6 +217,7 @@ describe("Message handler V2 - Tenant tests", () => {
         { type: "TenantCertifiedDiscreteAttributeUpdated" },
         { type: "TenantRemoteIdAssigned" },
         { type: "MaintenanceTenantRemoteIdDeleted" },
+        { type: "TenantParentUpdated" },
       ];
 
       for (const event of events) {
