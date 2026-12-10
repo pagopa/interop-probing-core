@@ -550,6 +550,7 @@ describe("Message handler V2 - EService tests", () => {
         { type: "EServiceArchivingRequestApprovedByDelegator" },
         { type: "EServiceArchivingRequestCanceledByDelegate" },
         { type: "EServiceArchivingRequestCanceledByRevokedDelegation" },
+        { type: "EServiceDescriptorRestoredToDraftByRevokedDelegation" },
       ];
 
       for (const event of events) {

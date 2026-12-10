@@ -305,6 +305,7 @@ export async function handleMessageV2(
           "EServiceArchivingRequestApprovedByDelegator",
           "EServiceArchivingRequestCanceledByDelegate",
           "EServiceArchivingRequestCanceledByRevokedDelegation",
+          "EServiceDescriptorRestoredToDraftByRevokedDelegation",
         ),
       },
       async (evt) => {
